@@ -9,7 +9,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%26+Agentic+AI;Building+Intelligent+Applications;Exploring+RAG+%26+LLMs" />
 </p>
 
-<img align="right" alt="Coding" width="380" src="https://iconscout.com/lottie-animation/programmer-male-animation_9111751">
+<img align="right" alt="Coding" width="380" src="https://gifdb.com/images/high/umiko-ahagon-desktop-programming-eg5f8g2281ekfhde.webp">
 
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=nihalkarkeraa&label=Profile%20Views&color=0e75b6&style=flat" alt="nihalkarkeraa" />
