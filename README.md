@@ -131,8 +131,12 @@
 <img align="center" src="https://streak-stats.demolab.com/?user=nihalkarkeraa&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-<p>
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=nihalkarkeraa&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+<p align="center">
+  <img
+    src="https://gitshine.com/graph?username=nihalkarkeraa&theme=tokyo-night&hide_border=true"
+    alt="Nihal's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
 ---
