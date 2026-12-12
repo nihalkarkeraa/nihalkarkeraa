@@ -9,7 +9,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%26+Agentic+AI;Building+Intelligent+Applications;Exploring+RAG+%26+LLMs" />
 </p>
 
-<img align="right" alt="Coding" width="380" src="./assets/programmer.gif">
+<img align="right" alt="Coding" width="380" src="programmer.gif">
 
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=nihalkarkeraa&label=Profile%20Views&color=0e75b6&style=flat" alt="nihalkarkeraa" />
