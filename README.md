@@ -1,5 +1,5 @@
 
-![MasterHead](https://qrangers.com/wp-content/uploads/2021/09/Banner-Introduction-to-3D-Animation.png.webp)
+![MasterHead](./banner.jpg)
 
 <h1 align="center">Hi there 👋, I'm Nihal Karkera</h1>
 
