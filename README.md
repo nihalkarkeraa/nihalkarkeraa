@@ -30,15 +30,20 @@
 
 <h3 align="left">🚀 Featured Projects:</h3>
 
-**🧠 MemoryOS – AI Knowledge & Research Assistant**
-- RAG-based document intelligence and semantic search.
-- Local LLM inference, ChromaDB and Neo4j.
-- Source-grounded answers and knowledge graph analysis.
-
 **🏥 UteroCare – AI-Based Uterine Disease Detection**
 - EfficientNetV2-S and XGBoost-based multimodal classification.
 - Grad-CAM visual explanations and risk assessment.
 - Built using PyTorch and Django.
+  
+**⚡ QuickRecall – RAG Chatbot with Semantic Caching**
+- Semantic cache that reuses answers for similar questions, skipping retrieval and the LLM.
+- Cosine-similarity matching with TTL expiry, LRU eviction and a threshold tuned on a test set.
+- FastAPI, React, ChromaDB, Ollama and Docker.
+
+**🧠 MemoryOS – AI Knowledge & Research Assistant**
+- RAG-based document intelligence and semantic search.
+- Local LLM inference, ChromaDB and Neo4j.
+- Source-grounded answers and knowledge graph analysis.
 
 **🫀 AORTIX – AI Cardiovascular Digital Twin**
 - AI-powered cardiovascular prediction and treatment simulation.
